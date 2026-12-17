@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909"><title>KATEN TV</title>
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="mark">▶</span><span>KATEN <b>TV</b></span></div><button class="profile" aria-label="Profile">KR</button></header>
+<main>
+<section class="hero"><p class="eyebrow">YOUR ENTERTAINMENT. YOUR WORLD.</p><h1>Stories worth<br><em>watching.</em></h1><p>Discover comedy, music, films and local creators.</p><button class="gold-btn" onclick="document.querySelector('#discover').scrollIntoView({behavior:'smooth'})">Explore videos</button></section>
+<nav class="tabs"><button class="active" data-filter="All">For you</button><button data-filter="Comedy">Comedy</button><button data-filter="Music">Music</button><button data-filter="Films">Films</button><button data-filter="News">News</button></nav>
+<section id="discover"><div class="section-head"><h2>Discover</h2><span>Fresh picks</span></div><div class="grid" id="videos"></div></section>
+<section class="upload-panel"><div><p class="eyebrow">CREATOR STUDIO</p><h2>Have a story to share?</h2><p>Upload your video for moderator review.</p></div><label class="gold-btn upload-label">Choose video<input id="upload" type="file" accept="video/*" hidden></label><p id="upload-note" class="small"></p></section>
+<section class="admin-panel"><p class="eyebrow">ADMIN AREA · DEMO</p><h2>Content moderation</h2><p>In the live service, only the founder/admin account can approve, reject or remove uploads. This preview does not publish files or provide secure accounts.</p><div class="admin-actions"><button class="outline-btn" onclick="alert('Admin sign-in and moderation queue will be connected to the secure backend.')">Open admin dashboard</button></div></section>
+</main>
+<footer><div class="brand"><span class="mark">▶</span><span>KATEN <b>TV</b></span></div><p>Founded by Katen Ratumba</p><small>© 2026 KATEN TV · Community guidelines apply</small></footer>
+<script src="app.js"></script>
+</body></html>
